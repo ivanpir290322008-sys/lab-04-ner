@@ -155,4 +155,3 @@ if __name__ == '__main__':
     payload = ''.join(json.dumps(row, ensure_ascii=False) + '\n' for row in generate()).encode()
     path.write_bytes(payload)
     print(len(generate()), hashlib.sha256(payload).hexdigest())
-

@@ -105,4 +105,3 @@ path.mkdir(exist_ok=True)
     seconds=round(time.monotonic()-started, 2), python=platform.python_version(), os=platform.platform(),
     torch=torch.__version__, numpy=np.__version__, device=str(device), threads=torch.get_num_threads(),
     cpu=platform.processor(), predictions=test), ensure_ascii=False, indent=2), encoding='utf-8')
-

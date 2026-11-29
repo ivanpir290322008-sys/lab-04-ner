@@ -17,4 +17,3 @@ for prediction in predictions:
     row = rows[prediction['id']]
     masked.append(dict(id=row['id'], before=row['text'], after=mask(row['text'], prediction['entities'])))
 args.output.write_text(''.join(json.dumps(row, ensure_ascii=False) + '\n' for row in masked), encoding='utf-8')
-

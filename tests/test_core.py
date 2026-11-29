@@ -36,4 +36,3 @@ class Checks(unittest.TestCase):
     def test_mask(self):
         self.assertEqual(mask('код УЧ-123456 верен', [(4, 13, 'ИДЕНТИФИКАТОР'), (7, 13, 'ДАТА')]),
                          'код [ПДН] верен')
-

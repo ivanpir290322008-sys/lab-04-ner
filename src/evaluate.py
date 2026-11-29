@@ -103,4 +103,3 @@ if not args.rules_only:
         (reports / f'{name}-run.json').write_text(json.dumps(
             {k: v for k, v in log.items() if k != 'predictions'}, ensure_ascii=False, indent=2), encoding='utf-8')
     (reports / 'lab04-errors.md').write_text('\n'.join(gallery) + '\n', encoding='utf-8')
-
