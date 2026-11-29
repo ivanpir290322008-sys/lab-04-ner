@@ -1,0 +1,43 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.4030492802460988,
+      "validation_f1": 0.8135593220338984,
+      "elapsed": 39.16
+    },
+    {
+      "epoch": 2,
+      "loss": 0.24142238001028696,
+      "validation_f1": 0.9690721649484536,
+      "elapsed": 75.78
+    },
+    {
+      "epoch": 3,
+      "loss": 0.05102861734728018,
+      "validation_f1": 1.0,
+      "elapsed": 110.41
+    },
+    {
+      "epoch": 4,
+      "loss": 0.018487438559532166,
+      "validation_f1": 1.0,
+      "elapsed": 139.67
+    },
+    {
+      "epoch": 5,
+      "loss": 0.01073653087951243,
+      "validation_f1": 1.0,
+      "elapsed": 171.36
+    }
+  ],
+  "best_epoch": 3,
+  "seconds": 173.2,
+  "python": "3.12.14",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.8.0+cpu",
+  "numpy": "2.3.5",
+  "device": "cpu",
+  "threads": 8,
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD"
+}
